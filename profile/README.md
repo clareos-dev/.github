@@ -2,9 +2,9 @@
 <div align="center">
   <a href="https://clareos.in">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/hero-banner-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/hero-banner-light.svg" />
-      <img src="https://clareos.in/profile/hero-banner-dark.svg" alt="ClareOS — Everything You Need for Cloudflare Development" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/hero-banner-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/hero-banner-light.svg" />
+      <img src="https://clareos.github.io/profile/hero-banner-dark.svg" alt="ClareOS — Everything You Need for Cloudflare Development" width="100%" />
     </picture>
   </a>
 
@@ -49,9 +49,9 @@
 <div align="center">
   <a href="https://clareos.in/developers">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/telemetry-strip-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/telemetry-strip-light.svg" />
-      <img src="https://clareos.in/profile/telemetry-strip-dark.svg" alt="ClareOS Live GitHub Telemetry" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/telemetry-strip-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/telemetry-strip-light.svg" />
+      <img src="https://clareos.github.io/profile/telemetry-strip-dark.svg" alt="ClareOS Live GitHub Telemetry" width="100%" />
     </picture>
   </a>
 </div>
@@ -72,9 +72,9 @@
 <div align="center">
   <a href="https://clareos.in/platform">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/capabilities-matrix-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/capabilities-matrix-light.svg" />
-      <img src="https://clareos.in/profile/capabilities-matrix-dark.svg" alt="ClareOS 12-Service Cloudflare Capabilities Grid" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/capabilities-matrix-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/capabilities-matrix-light.svg" />
+      <img src="https://clareos.github.io/profile/capabilities-matrix-dark.svg" alt="ClareOS 12-Service Cloudflare Capabilities Grid" width="100%" />
     </picture>
   </a>
 </div>
@@ -84,9 +84,9 @@
 <div align="center">
   <a href="https://clareos.in/docs">
     <picture>
-      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/architecture-pipeline-dark.svg" />
-      <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/architecture-pipeline-light.svg" />
-      <img src="https://clareos.in/profile/architecture-pipeline-dark.svg" alt="ClareOS End-to-End Edge Execution Chain" width="100%" />
+      <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/architecture-pipeline-dark.svg" />
+      <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/architecture-pipeline-light.svg" />
+      <img src="https://clareos.github.io/profile/architecture-pipeline-dark.svg" alt="ClareOS End-to-End Edge Execution Chain" width="100%" />
     </picture>
   </a>
 </div>
@@ -177,7 +177,7 @@
 <div align="center">
   <br />
   <a href="https://clareos.in">
-    <img src="https://clareos.in/brand/clareos-logo.png" alt="ClareOS" width="36" height="36" />
+    <img src="https://clareos.github.io/brand/clareos-logo.png" alt="ClareOS" width="36" height="36" />
   </a>
   <br />
   <sub>Released under the <a href="https://github.com/ClareOS/ClareOS/blob/main/LICENSE"><strong>MIT License</strong></a> · Everything You Need for Cloudflare Development.</sub>
