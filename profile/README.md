@@ -3,9 +3,9 @@
 
 <a href="https://clareos.in">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/hero-banner-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/hero-banner-light.svg">
-    <img src="https://clareos.github.io/profile/hero-banner-dark.svg" alt="ClareOS — Cloud infrastructure and edge platform" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/hero-banner-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/hero-banner-light.svg">
+    <img src="https://clareos.in/profile/hero-banner-dark.svg" alt="ClareOS — Cloud infrastructure and edge platform" width="100%">
   </picture>
 </a>
 
@@ -29,9 +29,9 @@ An edge-first cloud platform for managing infrastructure, deployments, storage, 
 
 <a href="https://clareos.in/developers">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/telemetry-strip-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/telemetry-strip-light.svg">
-    <img src="https://clareos.github.io/profile/telemetry-strip-dark.svg" alt="ClareOS engineering telemetry" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/telemetry-strip-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/telemetry-strip-light.svg">
+    <img src="https://clareos.in/profile/telemetry-strip-dark.svg" alt="ClareOS engineering telemetry" width="100%">
   </picture>
 </a>
 
@@ -56,9 +56,9 @@ ClareOS brings infrastructure management and application delivery into one integ
 
 <a href="https://clareos.in/platform">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/capabilities-matrix-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/capabilities-matrix-light.svg">
-    <img src="https://clareos.github.io/profile/capabilities-matrix-dark.svg" alt="ClareOS platform capabilities matrix" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/capabilities-matrix-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/capabilities-matrix-light.svg">
+    <img src="https://clareos.in/profile/capabilities-matrix-dark.svg" alt="ClareOS platform capabilities matrix" width="100%">
   </picture>
 </a>
 
@@ -84,9 +84,9 @@ Explore the [ClareOS platform](https://clareos.in/platform).
 
 <a href="https://clareos.in/docs">
   <picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.github.io/profile/architecture-pipeline-dark.svg">
-    <source media="(prefers-color-scheme: light)" srcset="https://clareos.github.io/profile/architecture-pipeline-light.svg">
-    <img src="https://clareos.github.io/profile/architecture-pipeline-dark.svg" alt="ClareOS architecture and deployment pipeline" width="100%">
+    <source media="(prefers-color-scheme: dark)" srcset="https://clareos.in/profile/architecture-pipeline-dark.svg">
+    <source media="(prefers-color-scheme: light)" srcset="https://clareos.in/profile/architecture-pipeline-light.svg">
+    <img src="https://clareos.in/profile/architecture-pipeline-dark.svg" alt="ClareOS architecture and deployment pipeline" width="100%">
   </picture>
 </a>
 
@@ -175,7 +175,7 @@ For questions, suggestions, and contributions, visit the [community portal](http
 <div align="center">
 
 <a href="https://clareos.in">
-  <img src="https://clareos.github.io/brand/clareos-logo.png" alt="ClareOS Logo" width="120">
+  <img src="https://clareos.in/brand/clareos-logo.png" alt="ClareOS Logo" width="120">
 </a>
 
 ### ClareOS
